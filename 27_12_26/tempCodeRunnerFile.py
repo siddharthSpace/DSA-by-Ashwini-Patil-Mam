@@ -1,28 +1,42 @@
-def merge_sort(arr):
-#     if len(arr) <= 1:
-#         return arr
-    
-#     mid = len(arr) // 2
-#     left = merge_sort(arr[:mid])
-#     right = merge_sort(arr[mid:])
+import math
 
-#     return merge(left, right)
+# print(math.sqrt(25))
+# print(math.factorial(5))
+# print(math.pi)
 
-# def merge(left , right):
-#     result = []
-#     i = j = 0
 
-#     while i < len(left) and j < len(right):
-#         if left[i] <= right[j]:
-#             result.append(left[i])
-#             i += 1
-#         else:
-#             result.append(right[j])
-#             j += 1
-        
-#     result.extend(left[i:])
-#     result.extend(right[j:])
-#     return result
 
-# print(merge_sort([2,5,7,6,9]))
+
+# from math import sqrt
+
+# print(sqrt(64))
+
+
+
+# import math as m
+# print(m.sqrt(100))
+
+
+# from math import *
+# print(sqrt(49))
+# print(pow(2, 3))
+
+
+
+
+# import math
+
+# print(math.sqrt(36))
+# print(math.factorial(5))
+# print(math.ceil(4.2))
+# print(math.floor(4.8))
+
+
+
+# import random
+
+# print(random.randint(1, 100))
+# print(random.choice(["python ", "Java ", "C++"]))
+
+
 
